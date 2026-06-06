@@ -1,0 +1,31 @@
+# Hi, I'm Kamlesh Kumar 👋
+
+🎓 CSE Student at ABES Engineering College
+🎓 BS Student at IIT Madras 
+🤖 Interested in AI/ML, Generative AI, LLMs, Cloud & MLOps
+💻 Full Stack Developer (React, Node.js, Express, MongoDB)
+🌱 Currently learning AWS and Production AI Systems
+
+## Skills
+- Python
+- C++
+- JavaScript
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Git & GitHub
+- AWS
+- Machine Learning
+
+## Featured Projects
+- AI Resume Analyzer
+- E-Commerce Website
+- RAG Chatbot
+- Weather Dashboard
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/kamlesh-kumar-b70279384/
+Email: kamlesh1285ky@gmail.com
+Whatsapp:- 7073887930
+Phone- 7073887930, 8340679360
